@@ -1,10 +1,6 @@
 package uas;
 
-/**
- * Class abstrak Character.
- * Induk (parent) untuk Player dan Enemy -> INHERITANCE.
- * Semua atribut private -> ENCAPSULATION.
- */
+
 public abstract class Character {
 
     // ===== ATRIBUT (private = encapsulation) =====

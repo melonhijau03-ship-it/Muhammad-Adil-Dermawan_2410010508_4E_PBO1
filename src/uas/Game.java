@@ -2,10 +2,7 @@ package uas;
 
 import java.util.Scanner;
 
-/**
- * Game.java -> class utama (IO SEDERHANA).
- * Berisi ARRAY musuh, PERULANGAN, SELEKSI, dan ERROR HANDLING.
- */
+
 public class Game {
 
     private static Scanner scanner = new Scanner(System.in);

@@ -2,14 +2,7 @@ package uas;
 
 import java.util.Random;
 
-/**
- * Player extends Character -> INHERITANCE.
- * Meng-override serang() dengan versi sendiri -> POLYMORPHISM.
- *
- * Catatan: inventory sengaja dibuat pakai ARRAY biasa (bukan class Item
- * terpisah) supaya jumlah class di project tetap ringkas, tapi konsep
- * ARRAY dan ATRIBUT tetap terpenuhi.
- */
+
 public class Player extends Character {
 
     private int exp;

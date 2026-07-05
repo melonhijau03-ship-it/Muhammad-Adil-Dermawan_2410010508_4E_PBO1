@@ -1,14 +1,6 @@
 package uas;
 
-/**
- * Enemy extends Character -> INHERITANCE.
- *
- * Catatan: daripada bikin class terpisah untuk tiap jenis musuh
- * (Goblin, Dragon, dst), di sini cukup 1 class Enemy dengan atribut
- * "jenis" yang menentukan gaya serangannya lewat SELEKSI (if/else)
- * di dalam serang(). Polymorphism tetap ada karena serang() versi
- * Enemy ini beda dari versi Player.
- */
+
 public class Enemy extends Character {
 
     private String jenis;      // contoh: "Goblin" atau "Dragon"
